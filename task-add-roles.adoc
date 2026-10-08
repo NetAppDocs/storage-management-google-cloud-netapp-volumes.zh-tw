@@ -18,11 +18,11 @@ summary: NetApp Console需要為成員指派正確的角色。
 
 
 
-[[assign-roles-to-the-service-account-member]]
-== 為服務帳戶成員指派角色
+[[assign-roles-to-netapp-console-users]]
+== 為 NetApp Console 使用者指派角色
 
 . 登入 https://docs.netapp.com/us-en/console-setup-admin/task-logging-in.html["NetApp Console"^]。
-. 選擇*管理*，然後選擇*身分和存取*。
+. 選擇 *管理*、*身分和存取*，然後選擇 *成員*。
 . 選擇操作選單image:screenshot_gallery_options.gif["帶有三個點的圖示。"]在要指派角色的成員旁邊，選擇「新增角色」。
 . 若要新增角色，請完成對話方塊中的步驟：
 +

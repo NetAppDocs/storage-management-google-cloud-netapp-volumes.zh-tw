@@ -22,7 +22,7 @@ sidebar:
     entries:
     - title: 了解Google Cloud NetApp Volumes
       url: "/concept-gcnv.html"
-    - title: 入門工作流程
+    - title: Google Cloud NetApp Volumes 快速入門
       url: "/task-quick-start.html"
     - title: 設定Google Cloud NetApp Volumes
       url: "/task-set-up-gcnv.html"

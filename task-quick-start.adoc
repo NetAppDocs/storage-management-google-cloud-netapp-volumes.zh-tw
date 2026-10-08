@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-quick-start.html 
 keywords: set up google cloud netapp volumes, quick start,system 
-summary: 透過設定 Google Cloud 然後建立系統來開始使用Google Cloud NetApp Volumes 。 
+summary: 透過指派 NetApp Console 角色、新增憑證與探索系統，開始使用 Google Cloud NetApp Volumes。 
 ---
-= 入門工作流程
+= Google Cloud NetApp Volumes 快速入門
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,16 +14,16 @@ summary: 透過設定 Google Cloud 然後建立系統來開始使用Google Cloud
 
 
 [role="lead"]
-透過設定 Google Cloud，然後建立系統來開始使用Google Cloud NetApp Volumes 。
+透過指派您的 NetApp Console 角色、新增憑證並探索系統，開始使用 Google Cloud NetApp Volumes。
 
-.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["一"] link:task-set-up-gcnv.html["設定Google Cloud NetApp Volumes"]
-[role="quick-margin-para"]
-從 Google 建立一個服務帳戶。
-
-.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["二"] link:task-add-roles.html["分配角色"]
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["一"] link:task-add-roles.html["分配角色"]
 [role="quick-margin-para"]
 在NetApp Console中，為成員指派正確的角色。
 
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["二"] link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/add-credentials.html["新增憑證"]
+[role="quick-margin-para"]
+在 NetApp Console 中，新增 Google Cloud NetApp Volumes 憑證。
+
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["三"] link:task-create-system.html["新增系統"]
 [role="quick-margin-para"]
-在NetApp Console中，按一下 *新增系統*，然後按一下 *Google Cloud Platform*，然後按一下 * Google Cloud NetApp Volumes*，然後按一下 *發現*。提供有關服務帳戶和 Google Cloud 項目的詳細資訊。
+在 NetApp Console 中，使用憑證、Google Cloud 專案和受支援的區域探索系統。

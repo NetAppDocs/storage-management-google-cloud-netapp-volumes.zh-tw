@@ -4,7 +4,7 @@ permalink: task-manage-volumes.html
 keywords: google cloud netapp volumes, view volumes 
 summary: 設定係統後，您可以查看您的 Google Cloud NetApp磁碟區。 
 ---
-= 管理現有捲
+= 在 Google Cloud NetApp Volumes 中管理磁碟區
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

@@ -22,10 +22,10 @@ summary: 在NetApp Console中新增 Netapp Volumes for Google Cloud 系統以檢
 NOTE: 如果您在多個 Google Cloud 專案中擁有訂閱和磁碟區，則需要為每個專案執行此任務。
 
 .開始之前
-為每個項目新增訂閱時，您必須提供以下資訊：
+在為每個專案新增系統之前，請確定：
 
-* Google 服務帳戶電子郵件地址
-* 項目名稱
+* Google Cloud 服務帳戶已設定，且其憑證可在 NetApp Console 中取得。如需詳細資訊，請參閱 link:task-set-up-gcnv.html["設定Google Cloud NetApp Volumes"]。
+* 您在 NetApp Console 中擁有 Google Cloud NetApp Volumes 管理員或檢視者角色。如需詳細資訊，請參閱 link:task-add-roles.html["指派Google Cloud NetApp Volumes角色"]。
 
 
 .步驟
@@ -35,10 +35,11 @@ NOTE: 如果您在多個 Google Cloud 專案中擁有訂閱和磁碟區，則需
 . 提供有關您的NetApp Volumes 訂閱的資訊：
 +
 .. 輸入您想要使用的系統名稱。
-.. 貼上關聯的 Google 服務帳戶電子郵件地址。有關詳細信息，請參閱link:task-set-up-gcnv.html["設定服務帳戶"]。
-.. 選擇“套用憑證”以檢索項目名稱和區域。
-.. 從「*專案名稱*」中選擇您的 Google Cloud 專案的名稱。
-.. 從「區域」中選擇要建立系統的區域。該區域必須是Google Cloud NetApp Volumes支援的區域之一。
+.. 從 *憑證* 中，選取要使用的 Google Cloud NetApp Volumes 憑證。
++
+如果未列出任何憑證，請先新增 Google Cloud NetApp Volumes 憑證，然後再繼續。在新增憑證之前，專案和區域選擇功能將無法使用。
+
+.. 從 *區域* 中選擇 Google Cloud NetApp Volumes 支援的區域。
 .. 選擇*發現*。
 
 
